@@ -1,0 +1,21 @@
+{
+	"folders": [
+		{
+			"path": "../../../customReact"
+		},
+		{
+			"path": "../../../01vitereact"
+		},
+		{
+			"path": "../.."
+		}
+	],
+	"settings": {
+		"emmet.includeLanguages": {
+			"javascript": "javascript",
+			"javascriptreact": "javascript",
+			"typescript": "typescript",
+			"typescriptreact": "typescript"
+		}
+	}
+}
